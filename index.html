@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Password Generator</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div id="container">
+    <img src="imagem cadeado.webp" id="password_img" width="80" alt="Ícone de cadeado">
+    
+    <h1 id="title">Gerar senha</h1>
+
+    <div id="password_container">
+      <span id="password"></span>
+      <button id="copy">
+        <i class="fa-solid fa-copy"></i>
+      </button>
+    </div>
+
+    <div id="password_items">
+      
+      <div class="item">
+        <input id="size" name="size" type="number">
+        <label for="size">Quantidade de caracteres</label>
+      </div>
+
+      <div class="item">
+        <input type="checkbox" name="include_uppercase" id="include_uppercase">
+        <label for="include_uppercase">Incluir letra maiúscula</label>
+      </div>
+
+      <div class="item">
+        <input type="checkbox" name="include_lowercase" id="include_lowercase">
+        <label for="include_lowercase">Incluir letra minúscula</label>
+      </div>
+
+      <div class="item">
+        <input type="checkbox" name="include_numbers" id="include_numbers">
+        <label for="include_numbers">Incluir número</label>
+      </div>
+
+      <div class="item">
+        <input type="checkbox" name="include_special" id="include_special_character">
+        <label for="include_special_character">Incluir caracter especial</label>
+      </div>
+
+    </div>
+
+    <button id="generate">Gerar senha</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
